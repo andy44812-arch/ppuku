@@ -119,3 +119,8 @@ poll_date,pollster,sample_size,response_rate_pct,election,candidate,party,suppor
 2026-05-27,중앙일보-케이스탯리서치,(unknown),(unknown),2026_buksu_gap_byelection_2way_A,한동훈,무소속,45.0,무선 전화면접 100%
 2026-05-27,중앙일보-케이스탯리서치,(unknown),(unknown),2026_buksu_gap_byelection_2way_B,하정우,더불어민주당,41.0,무선 전화면접 100%
 2026-05-27,중앙일보-케이스탯리서치,(unknown),(unknown),2026_buksu_gap_byelection_2way_B,박민식,국민의힘,34.0,무선 전화면접 100%
+2026-05-27,여론조사꽃,502,9.0,2026_buksu_gap_byelection,하정우,더불어민주당,37.5,
+2026-05-27,여론조사꽃,502,9.0,2026_buksu_gap_byelection,한동훈,무소속,39.1,
+2026-05-27,여론조사꽃,502,9.0,2026_buksu_gap_byelection,박민식,국민의힘,17.5,
+2026-05-27,여론조사꽃,502,9.0,2026_buksu_gap_byelection_2way_A,하정우,더불어민주당,41.7,
+2026-05-27,여론조사꽃,502,9.0,2026_buksu_gap_byelection_2way_A,한동훈,무소속,43.6,
